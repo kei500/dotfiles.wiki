@@ -1,3 +1,13 @@
+# install zsh to mac
+```bash
+# user
+brew install zsh
+# root
+echo /usr/local/bin/zsh >> /etc/shells
+# user
+chsh -s /usr/local/bin/zsh
+```
+
 # font for powerline
 以下で Ricty をインストール後，ターミナルの設定から「Ricty Discord for Powerline」を選択する。
 ```bash

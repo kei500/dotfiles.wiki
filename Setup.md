@@ -1,3 +1,9 @@
+# install dein's plugin
+```
+vim
+:call dein#install()
+```
+
 # install zsh to mac
 ```bash
 # user

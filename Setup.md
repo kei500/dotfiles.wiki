@@ -1,3 +1,12 @@
+# install vim
+最新のバージョンをインストールする (ソースから)
+```bash
+git clone https://github.com/vim/vim.git
+cd vim
+make
+sudo make install
+```
+
 # install dein's plugin
 ```
 vim

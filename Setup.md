@@ -1,10 +1,39 @@
-# install vim
-最新のバージョンをインストールする (ソースから)
+# install vim (CentOS 6)
+最新バージョンをソースからインストールする
 ```bash
 git clone https://github.com/vim/vim.git
 cd vim
 make
 sudo make install
+```
+
+# install tmux (CentOS 6)
+最新バージョンをソースからインストールする
+```bash
+sudo yum install automake
+sudo yum install libtool
+
+wget https://invisible-island.net/datafiles/release/byacc.tar.gz
+tar zxvf byacc.tar.gz 
+cd byacc-20200330/
+./configure 
+make
+sudo make install
+
+wget -O libevent-2.0.22-stable.tar.gz http://sourceforge.net/projects/levent/files/release-2.0.22-stable/libevent-2.0.22-stable.tar.gz/download
+tar zxf libevent-2.0.22-stable.tar.gz
+cd libevent-2.0.22-stable
+./configure
+make
+sudo make install
+
+git clone git@github.com:tmux/tmux.git
+cd tmux
+sh autogen.sh
+./configure
+make
+sudo make install
+sudo echo /usr/local/lib /etc/ld.so.conf.d/libevent.conf
 ```
 
 # install dein's plugin

@@ -1,4 +1,4 @@
-# install vim (CentOS 6)
+# install vim
 最新バージョンをソースからインストールする
 ```bash
 git clone https://github.com/vim/vim.git
@@ -7,7 +7,14 @@ make
 sudo make install
 ```
 
-# install tmux (CentOS 6)
+# install tmux
+## CentOS 7
+```bash
+sudo yum install http://galaxy4.net/repo/galaxy4-release-7-current.noarch.rpm
+sudo yum install tmux
+```
+
+## CentOS 6
 最新バージョンをソースからインストールする
 ```bash
 sudo yum install automake

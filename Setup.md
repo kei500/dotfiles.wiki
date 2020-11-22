@@ -1,6 +1,9 @@
 # install vim
 最新バージョンをソースからインストールする
 ```bash
+# 古い vim を消す
+sudo yum remove vim
+
 git clone https://github.com/vim/vim.git
 cd vim
 make

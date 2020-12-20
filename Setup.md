@@ -1,3 +1,6 @@
+# Terminal
+- iceberg: http://cocopon.github.io/iceberg.vim/
+
 # install vim
 最新バージョンをソースからインストールする
 ```bash

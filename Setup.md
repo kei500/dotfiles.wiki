@@ -14,6 +14,11 @@ sudo make install
 ```
 
 # install tmux
+## Mac
+```bash
+brew install tmux
+```
+
 ## CentOS 7
 ```bash
 sudo yum install http://galaxy4.net/repo/galaxy4-release-7-current.noarch.rpm

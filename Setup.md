@@ -25,37 +25,29 @@ sudo yum install http://galaxy4.net/repo/galaxy4-release-7-current.noarch.rpm
 sudo yum install tmux
 ```
 
-## CentOS 6
-最新バージョンをソースからインストールする
-```bash
-sudo yum install automake
-sudo yum install libtool
-
-wget https://invisible-island.net/datafiles/release/byacc.tar.gz
-tar zxvf byacc.tar.gz 
-cd byacc-20200330/
-./configure 
-make
-sudo make install
-
-wget -O libevent-2.0.22-stable.tar.gz http://sourceforge.net/projects/levent/files/release-2.0.22-stable/libevent-2.0.22-stable.tar.gz/download
-tar zxf libevent-2.0.22-stable.tar.gz
-cd libevent-2.0.22-stable
-./configure
-make
-sudo make install
-
-git clone git@github.com:tmux/tmux.git
-cd tmux
-sh autogen.sh
-./configure
-make
-sudo make install
-sudo echo /usr/local/lib /etc/ld.so.conf.d/libevent.conf
-```
-
 # install dein's plugin
-```
+```bash
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/Shougo/dein-installer.vim/master/installer.sh)"
+
+# 以下いずれも 1 を選択する
+
+# [ DEIN.VIM LOCATION ] 
+# 
+# 1 cache path (~/.cache/dein)
+# 2 local path (~/.local/share/dein)
+#
+# Select dein.vim location to clone with git (eg. 1 or 2)
+
+# [ CONFIG LOCATION ] 
+#
+# 1 vim path (~/.vimrc)
+# 2 neovim path (~/.config/nvim/init.vim)
+#
+# Select your editor config location (eg. 1 or 2)
+
+cd
+ln -sf dotfiles/vimrc .vimrc # .vimrc が上書きされるのでリンクし直す
+
 vim
 :call dein#install()
 ```
